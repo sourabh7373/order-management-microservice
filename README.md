@@ -1,6 +1,6 @@
 # Order Management Microservice
 
-Node.js microservice implementing REST APIs and event-driven workflows using Redis Pub/Sub.
+A scalable Node.js microservice implementing REST APIs and event-driven workflows using Redis Pub/Sub. Built with clean layered architecture and containerized using Docker.
 
 ## Tech Stack
 - Node.js
